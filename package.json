@@ -1,0 +1,9 @@
+{
+  "name": "apoya-basma-online",
+  "version": "1.0.0",
+  "private": true,
+  "description": "APOYA BASMA oyun sitesi ve küresel skor sıralaması",
+  "dependencies": {
+    "@neondatabase/serverless": "1.2.2"
+  }
+}
